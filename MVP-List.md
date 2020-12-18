@@ -1,37 +1,37 @@
-User Authentication
-User profile
-User info related
-User name/user info
-User avatar/profile picture
-User intro 
+1. User Authentication
 
-TODOLIST: Movies related - should be a short intro, can be linked to the 6th MVP
-Interests tags 
-Watched movies/TV shows 
-Watchlist
-Movie Info Page (API KEY)
-Rating 
-Info
-Name
-Aired time
-Casting
-tags(categories)
-Image
-Add it to users’ watched/ to watch list 
-If it is already added, then the user can only delete 
-search 
-Search based on movie names
-Search based on movie categories
-Search based on movie years
-Bonus: search based on castings members 
-6. Read me, production files...etc.
+   1. User profile
+   2. User info related
+   3. User name/user info
+   4. User avatar/profile picture
+   5. User intro
 
-BONUS
-     7 WatchList (Linked to MVP 4)
-Todo Movie 
-Watched Movie
+2. TODOLIST: Movies related - should be a short intro, can be linked to the 6th MVP
+   1. Interests tags
+   2. Watched movies/TV shows
+   3. Watchlist
+   4. Movie Info Page (API KEY)
+      1. Rating
+      2. Info
+      3. Name
+      4. Aired time
+      5. Casting
+      6. tags(categories)
+      7. Image
+3. Add it to users’ watched/ to watch list
+   If it is already added, then the user can only delete
+4. search
+   - Search based on movie names
+   - Search based on movie categories
+   - Search based on movie years
+   - Bonus: search based on castings members
 
- BONUS? Recommended movies  - based on the watched/want to watch history
-Based on interests tag + movies watched
-Recommended friends
-Based on interests tag + movies watched 
+5. Read me, production files...etc.
+### BONUS
+6. WatchList (Linked to MVP 4)
+    1. Todo Movie
+    2. Watched Movie
+
+### BONUS-2? 
+- Recommended movies - based on the watched/want to watch history based on interests tag + movies watched
+- Recommended friends Based on interests tag + movies watched
