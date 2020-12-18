@@ -1,0 +1,1 @@
+a collaborated MERN project by [Lily Zhaoyi Lu](https://github.com/lilyzhaoyilu), [Rex Gao](https://github.com/rexgao22), [Michael Chen](https://github.com/atlasneiko), and [Samuel Wong](https://github.com/Requiem-of-Zero).
