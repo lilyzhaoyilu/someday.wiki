@@ -3,7 +3,7 @@
 * Sample state - Michael 
 * Sample database /sample schema - Rex
 * API routes - Rex
-* Frontend routes -Michael
+* Frontend routes -Michael   
 Sam helps Michael and Rex
 
 
