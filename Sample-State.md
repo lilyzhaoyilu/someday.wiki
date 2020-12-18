@@ -8,7 +8,7 @@ entities: {
     imgUrl: "./server default",
     watched:[tt0944947],
     toWatch:[tt4566758],
-    interests:[action, drama]
+    interests:["action", "drama"]
     },
   },
 
@@ -21,7 +21,7 @@ entities: {
     year:{
          seriesStartYear:2011,
          seriesEndYear:2019},
-    genres: [action,adventure,drama,fantasy,romance],
+    genres: ["action", "adventure", "drama", "fantasy", "romance"],
     image:{
        height:1500,
        id:"/title/tt0944947/images/rm4204167425",
@@ -34,7 +34,7 @@ entities: {
     titleType:"movie",
     year:{
          year: 2020},
-    genres: [action,drama,fantasy,family],
+    genres: ["action", "drama", "fantasy", "family"],
     image:{
          height:2970
          id:"/title/tt0120762/images/rm2556312576"
