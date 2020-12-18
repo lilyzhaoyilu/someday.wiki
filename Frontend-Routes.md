@@ -10,6 +10,8 @@
     - `userInfo`
     - `shortWatchList`
     - `shortWatchHistory`
+    - `profileCommentIndex`
+      - `profileCommentItem`
 - `/users/:userId/edit`
   - `editUserForm`
 - `/users/:userId/watchList`
@@ -32,3 +34,10 @@
     - `addMovieButton`
     - `removeMovieButton`
     - `watchedButton`
+    - `currentUserComment`
+    - `movieCommentIndex`
+      - `movieCommentItem`
+- `/movies/:movieId/new-comment`
+  - `postCommentContainer`
+- `/comments/:commentId/edit`
+  - `editCommentContainer`
