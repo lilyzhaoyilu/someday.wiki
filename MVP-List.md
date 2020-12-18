@@ -1,5 +1,4 @@
 1. User Authentication
-
    1. User profile
    2. User info related
    3. User name/user info
@@ -25,8 +24,16 @@
    - Search based on movie categories
    - Search based on movie years
    - Bonus: search based on castings members
+5. Comments
+   - comments on movies/tv shows
+   - comments show up on the author's page
+   - comments show up on the user's page
+   - can be deleted
 
-5. Read me, production files...etc.
+6. Read me, production files...etc.
+
+
+
 ### BONUS
 6. WatchList (Linked to MVP 4)
     1. Todo Movie
