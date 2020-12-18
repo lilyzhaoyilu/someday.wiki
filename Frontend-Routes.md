@@ -1,0 +1,34 @@
+- `/`
+  - `Homepage`
+    - `serachBar`
+- `/signup`
+  - `sessionSignupContainer`
+- `/login`
+  - `sesseionLoginContainer`
+- `/users/:userId`
+  - `profile`
+    - `userInfo`
+    - `shortWatchList`
+    - `shortWatchHistory`
+- `/users/:userId/edit`
+  - `editUserForm`
+- `/users/:userId/watchList`
+  - `tagIndex`
+    - `tagItem`
+      - `toggleTagButton`
+  - `watchList`
+    - `watchListIndex`
+      - `watchListItem`
+        - `removeMovieButton`
+        - `addMovieButton`
+        - `watchedButton`
+  - `watchHistory`
+    - `watchHistoryIndex`
+      - `watchHistoryItem`
+        - `addMovieButton`
+- `/movies/:movieId`
+  - `MovieShow`
+    - `tagIndex`
+    - `addMovieButton`
+    - `removeMovieButton`
+    - `watchedButton`
