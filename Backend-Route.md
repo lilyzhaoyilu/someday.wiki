@@ -26,8 +26,7 @@
 * `DELETE /api/tag/:id` - delete user tags,
 * `POST /api/user/:id/tags` - add user tag,
 ## `comments`
-* `Get /api/users/:id/comments` - display users comments,
-* `Get /api/comments` - display all comments,
+* `Get /api/comments/:id` - display all comments,
 * `DELETE /api/comment/:id` - delete user comments,
 * `POST /api/comment` - add user comment,
 ##MoviePages
