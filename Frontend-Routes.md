@@ -12,21 +12,23 @@
     - `shortWatchHistory`
     - `profileCommentIndex`
       - `profileCommentItem`
+    - `postWatchListButton`
 - `/users/:userId/edit`
   - `editUserForm`
-- `/users/:userId/watchList`
+- `/users/:userId/watchListIndex`
   - `tagIndex`
     - `tagItem`
       - `toggleTagButton`
-  - `watchList`
-    - `watchListIndex`
-      - `watchListItem`
-        - `removeMovieButton`
-        - `addMovieButton`
-        - `watchedButton`
+  - `watchListIndex`
+    - `watchListItem`
+      - `watchMovieIndex`
+        - `watchMovieItem`
+          - `removeMovieButton`
+          - `addMovieButton`
+          - `watchedButton`
   - `watchHistory`
-    - `watchHistoryIndex`
-      - `watchHistoryItem`
+    - `historyMovieIndex`
+      - `historyMovieItem`
         - `addMovieButton`
 - `/movies/:movieId`
   - `MovieShow`
@@ -41,3 +43,7 @@
   - `postCommentContainer`
 - `/comments/:commentId/edit`
   - `editCommentContainer`
+- `/new-watchList`
+  - `postWatchListContainer`
+- `/watchList/:watchListId/edit`
+  - `editWatchListContainer`
