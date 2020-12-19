@@ -22,7 +22,7 @@
 * `Get /api/users/:id/watchedlist/` - display all user watchedlists
 ## `tags`
 * `Get /api/users/:id/tags` - display users tags,
-* `Get /api/tags` - display all tags,
+* `Get /api/tags` - display all tags,(only need this one)
 * `DELETE /api/tag/:id` - delete user tags,
 * `POST /api/user/:id/tags` - add user tag,
 ## `comments`
