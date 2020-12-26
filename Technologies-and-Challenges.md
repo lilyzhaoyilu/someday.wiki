@@ -1,0 +1,14 @@
+#### Architecture 
+The overall application architecture is geared toward a light and simple application.
+
+To that end, Someday is built with the MERN stack (MongoDB, Express, React, and Node). It features a frontend API to fetch the information of movies and TV shows. 
+
+##### Backend: Node, Express, and MongoDB
+The backend is mainly used to store user related data. The separation of frontend and backend allows a faster and easier development. 
+
+There are couple of challenges in this project. 
+
+#### the media database/API
+Since we are offering a search function of all movies and TV shows, we need to deal with handle a big amount of data. This challenges both the backend and frontend to consider their time complexity and query times when coding. 
+Also, since we are using a API for gathering all the data, we need try to minimize our API requests numbers. 
+
