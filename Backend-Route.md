@@ -7,6 +7,9 @@
 * `POST /api/users` - sign up
 * `Get /api/user/:id` - look up other users profile
 * `Get /api/users` - list other users
+* `DELETE /api/users/:id/tag/:id` - delete user tags,
+* `POST /api/user/:id/tags` - add user tag,
+* `Get /api/users/:id/tags` - display users tags,
 ## `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
@@ -21,10 +24,7 @@
 * `DELETE /api/watchedlist/:id` - delete the watchedlist
 * `Get /api/users/:id/watchedlist/` - display all user watchedlists
 ## `tags`
-* `Get /api/users/:id/tags` - display users tags,
 * `Get /api/tags` - display all tags,(only need this one)
-* `DELETE /api/tag/:id` - delete user tags,
-* `POST /api/user/:id/tags` - add user tag,
 ## `comments`
 * `Get /api/comments/:id` - display all comments,
 * `DELETE /api/comment/:id` - delete user comments,
