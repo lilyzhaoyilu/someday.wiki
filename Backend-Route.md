@@ -31,5 +31,7 @@
 * `Get /api/comments/:id` - display all comments,
 * `DELETE /api/comment/:id` - delete user comments,
 * `POST /api/comment` - add user comment,
-## `MoviePages`
-* `Get /api/MoviePages/:id` - display movie page,
+## `Movie`
+* `Get /api/movie/:id` - display movie,
+* `Get /api/movie` - display all movie,
+* `post /api/movie` - create movie,
