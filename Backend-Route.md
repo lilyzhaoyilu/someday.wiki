@@ -7,9 +7,6 @@
 * `POST /api/users` - sign up
 * `Get /api/user/:id` - look up other users profile
 * `Get /api/users` - list other users
-* `DELETE /api/users/:id/tag/:id` - delete user tags,
-* `POST /api/user/:id/tags` - add user tag,
-* `Get /api/users/:id/tags` - display users tags,
 ## `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
