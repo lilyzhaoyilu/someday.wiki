@@ -1,4 +1,4 @@
-# HTML
+__# HTML
 * GET / StaticPagesController#root
 
 # API Endpoints
@@ -6,7 +6,7 @@
 * `PATCH /api/user/:id` - update user profile,
 * `POST /api/register` - sign up
 * `Get /api/user/:id` - look up other users profile
-* `Get /api/user` - list other users
+
 ## `session`
 * `POST /api/login` - log in
 * `DELETE /api/logout` - log out
