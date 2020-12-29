@@ -22,8 +22,6 @@ __# HTML
 * `DELETE /api/watchedlist/:id` - delete the watchedlist
 * `Get /api/users/:id/watchedlist/` - display user watchedlists
 * `Get /api/users/:id/watchedlist/:id` - display user watchedlist
-## `tags`
-* `Get /api/tags` - display all tags,(only need this one)
 ## `comments`
 * `Get /api/comments/:id` - display all comments,
 * `DELETE /api/comment/:id` - delete user comments,
