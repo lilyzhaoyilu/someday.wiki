@@ -18,11 +18,13 @@
 * `POST /api/todolist` - create todo-list
 * `DELETE /api/todolist/:id` - delete the todolist
 * `Get /api/users/:id/todolist` - display user todolists
+* `Get /api/users/:id/todolist/:id` - display user todolist
 ## `watchedlists`
 * `PATCH /api/watchedlist/:id` - update watchedlist(add or delete movie),
 * `POST /api/watchedlist` - create watchedlist
 * `DELETE /api/watchedlist/:id` - delete the watchedlist
 * `Get /api/users/:id/watchedlist/` - display all user watchedlists
+* `Get /api/users/:id/watchedlist/:id` - display user watchedlist
 ## `tags`
 * `Get /api/tags` - display all tags,(only need this one)
 ## `comments`
