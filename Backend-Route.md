@@ -3,19 +3,19 @@
 
 # API Endpoints
 ## `users`
-* `PATCH /api/users/:id` - update user profile,
-* `POST /api/users` - sign up
+* `PATCH /api/user/:id` - update user profile,
+* `POST /api/register` - sign up
 * `Get /api/user/:id` - look up other users profile
-* `Get /api/users` - list other users
+* `Get /api/user` - list other users
 ## `session`
-* `POST /api/session` - log in
-* `DELETE /api/session` - log out
+* `POST /api/login` - log in
+* `DELETE /api/logout` - log out
 ## `todolists`
 * `PATCH /api/todolist/:id` - update todo-list(add or delete movie),
 * `POST /api/todolist` - create todo-list
 * `DELETE /api/todolist/:id` - delete the todolist
-* `Get /api/users/:id/todolist` - display user todolists
-* `Get /api/users/:id/todolist/:id` - display user todolist
+* `Get /api/user/:id/todolist` - display user todolists
+* `Get /api/user/:id/todolist/:id` - display user todolist
 ## `watchedlists`
 * `PATCH /api/watchedlist/:id` - update watchedlist(add or delete movie),
 * `POST /api/watchedlist` - create watchedlist
